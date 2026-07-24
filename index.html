@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Half Day Retreat «Новая Я» — New York</title>
+<meta name="description" content="Глубокое путешествие внутрь себя в Нью-Йорке. Кундалини йога, медитации, звуковая терапия, тантра-практика.">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #FAF7F2; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #3D2B1F; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+
+.hero {
+  position: relative;
+  height: 420px;
+  background: linear-gradient(180deg, rgba(61,43,31,0.3) 0%, rgba(61,43,31,0.7) 100%),
+              url('https://images.unsplash.com/photo-1534430480872-3498386e7856?w=1200&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-inner { padding: 20px; color: #fff; }
+.hero-label { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; opacity: 0.8; margin-bottom: 12px; }
+.hero h1 { font-size: 42px; font-weight: 300; margin-bottom: 8px; line-height: 1.1; }
+.hero h1 strong { font-weight: 700; }
+.hero-sub { font-size: 16px; opacity: 0.9; margin-bottom: 20px; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+  border-radius: 16px; padding: 10px 20px; border: 1px solid rgba(255,255,255,0.2);
+}
+.hero-badge .month { font-size: 10px; text-transform: uppercase; opacity: 0.7; }
+.hero-badge .day { font-size: 22px; font-weight: 700; }
+.hero-badge .sep { width: 1px; height: 30px; background: rgba(255,255,255,0.3); }
+.hero-badge .time { font-size: 14px; }
+
+.container { max-width: 600px; margin: 0 auto; padding: 0 24px; }
+
+.quote { padding: 40px 0; text-align: center; }
+.quote p { font-size: 17px; line-height: 1.7; color: #5C4A3D; font-style: italic; }
+.quote .line { width: 40px; height: 2px; background: #C4A882; margin: 24px auto 0; }
+
+.about { padding-bottom: 40px; }
+.about p { font-size: 15px; line-height: 1.7; color: #5C4A3D; text-align: center; }
+
+.photo { padding: 0 16px 40px; }
+.photo img { width: 100%; border-radius: 20px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); }
+
+.program-title { text-align: center; margin-bottom: 28px; }
+.program-title span { font-size: 11px; text-transform: uppercase; letter-spacing: 3px; color: #8B7355; }
+
+.program-list { display: flex; flex-direction: column; gap: 12px; padding-bottom: 40px; }
+.program-item {
+  display: flex; gap: 14px; align-items: flex-start;
+  background: #fff; border-radius: 16px; padding: 16px;
+  border: 1px solid #E8DDD0;
+}
+.program-item .icon { font-size: 22px; line-height: 1; }
+.program-item .title { font-weight: 600; font-size: 15px; margin-bottom: 2px; }
+.program-item .desc { font-size: 13px; color: #8B7355; }
+
+.vibe { padding-bottom: 40px; }
+.vibe-box {
+  background: #fff; border-radius: 20px; padding: 28px;
+  text-align: center; border: 1px solid #E8DDD0;
+}
+.vibe-box p { font-size: 15px; line-height: 1.7; color: #5C4A3D; font-style: italic; }
+
+.cta-text { text-align: center; padding-bottom: 24px; }
+.cta-text p { font-size: 22px; font-style: italic; color: #3D2B1F; }
+
+.price-box {
+  background: #3D2B1F; border-radius: 20px; padding: 28px;
+  text-align: center; color: #fff; margin-bottom: 40px;
+}
+.price-row { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 8px; }
+.price-now { font-size: 36px; font-weight: 700; color: #C4A882; }
+.price-old { font-size: 20px; text-decoration: line-through; opacity: 0.4; }
+.price-note { font-size: 14px; opacity: 0.8; margin-bottom: 4px; }
+.price-urgent { font-size: 13px; color: #C4A882; font-weight: 600; }
+
+.details { text-align: center; padding-bottom: 40px; }
+.details-inner { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; color: #8B7355; font-size: 14px; }
+
+.whatsapp { text-align: center; padding-bottom: 60px; }
+.whatsapp-label { font-size: 14px; color: #8B7355; margin-bottom: 16px; }
+.whatsapp-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: #25D366; color: #fff; text-decoration: none;
+  font-size: 16px; font-weight: 600; padding: 16px 32px;
+  border-radius: 50px; box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.whatsapp-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(37,211,102,0.4); }
+.whatsapp-btn svg { width: 22px; height: 22px; fill: currentColor; }
+.whatsapp-phone { font-size: 13px; color: #8B7355; margin-top: 12px; }
+
+.footer { text-align: center; padding: 0 24px 40px; }
+.footer-line { width: 30px; height: 1px; background: #D4C4B0; margin: 0 auto 16px; }
+.footer p { font-size: 12px; color: #8B7355; opacity: 0.6; }
+
+@media (max-width: 480px) {
+  .hero { height: 360px; }
+  .hero h1 { font-size: 34px; }
+  .container { padding: 0 16px; }
+  .photo { padding: 0 8px 40px; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <p class="hero-label">Half Day Retreat</p>
+    <h1><em>«Новая</em> <strong>Я»</strong></h1>
+    <p class="hero-sub">в Нью-Йорке</p>
+    <div class="hero-badge">
+      <div>
+        <div class="month">Aug</div>
+        <div class="day">15</div>
+      </div>
+      <div class="sep"></div>
+      <div class="time">3:00 PM – 8:00 PM</div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="quote">
+    <p>"А что, если всего за один вечер ты сможешь остановиться, услышать себя и почувствовать ту женщину, которой ты всегда хотела быть?"</p>
+    <div class="line"></div>
+  </div>
+
+  <div class="about">
+    <p>Приглашаем тебя на глубокое путешествие внутрь себя — пространство любви, женской энергии, осознанности и новых знакомств.</p>
+  </div>
+</div>
+
+<div class="photo">
+  <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80" alt="Meditation">
+</div>
+
+<div class="container">
+  <div class="program-title"><span>Программа</span></div>
+
+  <div class="program-list">
+    <div class="program-item">
+      <span class="icon">🌿</span>
+      <div>
+        <div class="title">Кундалини Йога</div>
+        <div class="desc">Пробуждение энергии и внутренней силы</div>
+      </div>
+    </div>
+    <div class="program-item">
+      <span class="icon">🌬</span>
+      <div>
+        <div class="title">Дыхательные практики</div>
+        <div class="desc">Освобождение от напряжения и возвращение к себе</div>
+      </div>
+    </div>
+    <div class="program-item">
+      <span class="icon">🧘‍♀️</span>
+      <div>
+        <div class="title">Медитации</div>
+        <div class="desc">Тишина, ясность и контакт со своей душой</div>
+      </div>
+    </div>
+    <div class="program-item">
+      <span class="icon">🔔</span>
+      <div>
+        <div class="title">Звуковая терапия с поющими чашами</div>
+        <div class="desc">Глубокое расслабление и восстановление</div>
+      </div>
+    </div>
+    <div class="program-item">
+      <span class="icon">💫</span>
+      <div>
+        <div class="title">Круг знакомства и женское пространство</div>
+        <div class="desc">Искреннее общение и новые связи</div>
+      </div>
+    </div>
+    <div class="program-item">
+      <span class="icon">🍵</span>
+      <div>
+        <div class="title">Церемония чаепития</div>
+        <div class="desc">Замедление, присутствие и наслаждение моментом</div>
+      </div>
+    </div>
+    <div class="program-item">
+      <span class="icon">✨</span>
+      <div>
+        <div class="title">Практики реализации намерения</div>
+        <div class="desc">Создание нового направления своей жизни</div>
+      </div>
+    </div>
+    <div class="program-item">
+      <span class="icon">❤️</span>
+      <div>
+        <div class="title">Тантра-практика</div>
+        <div class="desc">Раскрытие чувственности, энергии и любви к себе</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="photo">
+  <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80" alt="Yoga practice">
+</div>
+
+<div class="container">
+  <div class="vibe">
+    <div class="vibe-box">
+      <p>Это будет вечер, где можно оставить за дверью ежедневную суету, наполниться энергией, встретить близких по духу людей и открыть новую грань себя.</p>
+    </div>
+  </div>
+</div>
+
+<div class="photo">
+  <img src="https://images.unsplash.com/photo-1593811167562-9cef47bfc4d7?w=800&q=80" alt="Sound healing">
+</div>
+
+<div class="photo">
+  <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&q=80" alt="Women circle">
+</div>
+
+<div class="container">
+  <div class="cta-text">
+    <p>Ты готова встретиться с Новой Я? ✨</p>
+  </div>
+
+  <div class="price-box">
+    <div class="price-row">
+      <span class="price-now">$99</span>
+      <span class="price-old">$149</span>
+    </div>
+    <p class="price-note">Early Bird до 1 Августа</p>
+    <p class="price-urgent">🔥 Количество мест ограничено</p>
+  </div>
+
+  <div class="details">
+    <div class="details-inner">
+      <span>📍 New York</span>
+      <span>🗓 15 августа</span>
+      <span>⏰ 3:00 PM – 8:00 PM</span>
+    </div>
+  </div>
+
+  <div class="whatsapp">
+    <p class="whatsapp-label">Есть вопросы или готова забронировать место?</p>
+    <a href="https://wa.me/message/UZFEY4YFVQJ4P1" target="_blank" class="whatsapp-btn">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Написать в WhatsApp
+    </a>
+    <p class="whatsapp-phone">+1 215-740-6481</p>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-line"></div>
+  <p>Half Day Retreat «Новая Я» · New York · August 15</p>
+</div>
+
+</body>
+</html>
